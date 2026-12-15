@@ -19,6 +19,8 @@ if __name__ == "__main__":
                             "2.Amount to deposit\n"
                             "3.Amount to withdrew\n"
                             "4 Exit\n->")
+        logger.info("menu show the user")
+
         print("-"*44)
         try:
             if user_choice=="1":
