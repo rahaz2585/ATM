@@ -14,7 +14,7 @@ if __name__ == "__main__":
     print_text()
 
     while True:
-        print("-"*20,"MENU","-")
+        print("-"*20,"MENU","-"*20)
         user_choice = input("1.See opening balance\n"
                             "2.Amount to deposit\n"
                             "3.Amount to withdrew\n"
