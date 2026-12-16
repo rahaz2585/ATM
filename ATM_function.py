@@ -23,5 +23,3 @@ def withdraw(initial_balance:int)->int:
     else:
         print("insufficient balance!")
     return initial_balance
-
-
